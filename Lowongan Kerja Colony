@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KerjaYuk - Portal Lowongan Kerja</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.job-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.job-card h3 {
+    margin-top: 0;
+}
+
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>KerjaYuk</h1>
+    <p>Temukan Lowongan Kerja Impianmu</p>
+</header>
+
+<div class="container">
+
+    <div class="job-card">
+        <h3>Admin Online Shop</h3>
+        <p>Lokasi: Jakarta</p>
+        <p>Gaji: Rp 4.000.000 - 6.000.000</p>
+        <button onclick="scrollToForm()">Lamar Sekarang</button>
+    </div>
+
+    <div class="job-card">
+        <h3>Digital Marketing</h3>
+        <p>Lokasi: Bandung</p>
+        <p>Gaji: Rp 5.000.000 - 8.000.000</p>
+        <button onclick="scrollToForm()">Lamar Sekarang</button>
+    </div>
+
+    <div class="job-card">
+        <h3>Web Developer</h3>
+        <p>Lokasi: Remote</p>
+        <p>Gaji: Rp 7.000.000 - 12.000.000</p>
+        <button onclick="scrollToForm()">Lamar Sekarang</button>
+    </div>
+
+    <form id="applyForm">
+        <h2>Form Lamaran</h2>
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Posisi yang Dilamar" required>
+        <textarea placeholder="Pengalaman Kerja" rows="4"></textarea>
+        <button type="submit">Kirim Lamaran</button>
+    </form>
+
+</div>
+
+<footer>
+    © 2026 KerjaYuk - Portal Lowongan Kerja
+</footer>
+
+<script>
+function scrollToForm() {
+    document.getElementById("applyForm").scrollIntoView({behavior: "smooth"});
+}
+
+document.getElementById("applyForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Lamaran berhasil dikirim! Kami akan menghubungi Anda.");
+});
+</script>
+
+</body>
+</html>
